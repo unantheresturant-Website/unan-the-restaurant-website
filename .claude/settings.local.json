@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node --check script.js)",
+      "Bash(echo \"EXIT:$?\")",
+      "PowerShell(Get-Command node -ErrorAction SilentlyContinue)",
+      "PowerShell(Get-Command npx -ErrorAction SilentlyContinue)",
+      "PowerShell(node -v 2>$null)",
+      "Bash(xxd script.js)",
+      "Read(//c/Program Files/**)",
+      "Bash(where node *)",
+      "PowerShell($n = Get-Command node -ErrorAction SilentlyContinue; if \\($n\\) { Write-Output $n.Source } else { Write-Output \"no node\" })",
+      "Bash(awk '$1>1')",
+      "Bash(python3 -c ' *)",
+      "Bash(xxd index.html)",
+      "Bash(npx --yes playwright --version)",
+      "PowerShell(python --version 2>$null)",
+      "PowerShell(py --version 2>$null)",
+      "PowerShell(python --version)"
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+<svg width="480" height="480" viewBox="0 0 480 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+  <g fill="none" stroke="#7E1F2C" stroke-width="1.2">
+    <circle cx="240" cy="240" r="180"/>
+    <circle cx="240" cy="240" r="140"/>
+    <circle cx="240" cy="240" r="60"/>
+    <g>
+      <path d="M240 60 C270 110 270 170 240 240 C210 170 210 110 240 60Z"/>
+      <path d="M240 60 C270 110 270 170 240 240 C210 170 210 110 240 60Z" transform="rotate(45 240 240)"/>
+      <path d="M240 60 C270 110 270 170 240 240 C210 170 210 110 240 60Z" transform="rotate(90 240 240)"/>
+      <path d="M240 60 C270 110 270 170 240 240 C210 170 210 110 240 60Z" transform="rotate(135 240 240)"/>
+      <path d="M240 60 C270 110 270 170 240 240 C210 170 210 110 240 60Z" transform="rotate(180 240 240)"/>
+      <path d="M240 60 C270 110 270 170 240 240 C210 170 210 110 240 60Z" transform="rotate(225 240 240)"/>
+      <path d="M240 60 C270 110 270 170 240 240 C210 170 210 110 240 60Z" transform="rotate(270 240 240)"/>
+      <path d="M240 60 C270 110 270 170 240 240 C210 170 210 110 240 60Z" transform="rotate(315 240 240)"/>
+    </g>
+  </g>
+</svg>
