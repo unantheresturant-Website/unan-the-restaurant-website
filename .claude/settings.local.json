@@ -16,7 +16,10 @@
       "Bash(npx --yes playwright --version)",
       "PowerShell(python --version 2>$null)",
       "PowerShell(py --version 2>$null)",
-      "PowerShell(python --version)"
+      "PowerShell(python --version)",
+      "Bash(cd \"e:/Ecoder Project/Unan/Website\" && find . -maxdepth 3 -iname \"index.html\" 2>/dev/null)",
+      "Read(//e/Ecoder Project/Unan/Website/**)",
+      "Bash(cd \"e:/Ecoder Project/Unan/Website\" && ls -la Backup/ 2>/dev/null | head -20)"
     ]
   }
 }
